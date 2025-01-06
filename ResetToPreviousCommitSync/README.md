@@ -1,3 +1,6 @@
+> [!TIP]
+> git rebase 等於 VS Code 的 drop
+
 先找出你要後退到的 commit 的 Hash 識別碼：
 
 ```git log --oneline```
