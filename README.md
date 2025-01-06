@@ -21,3 +21,7 @@
 [當你想把 local 端的 commit 後退（破壞性、不保留）到前幾個版本，然後 GitHub 端也一樣](./ResetToPreviousCommitSync/)
 
 ---
+
+[當有在 local 端的使用者憑證（Credentials）問題，有個偷懶法]
+
+---
