@@ -1,7 +1,5 @@
 ### 在使用 Git 的時候，有時候會碰到麻煩的特殊需求或小問題要解決。這個專案專門記錄所有目前碰到過的狀況的解決方法。
 
-<br/>
-
 ---
 
 [當碰上檔名太長的問題（filename too long）](./FilenameTooLong/FilenameTooLongFix.pdf)
