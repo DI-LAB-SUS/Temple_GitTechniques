@@ -22,6 +22,6 @@
 
 ---
 
-[當有在 local 端的使用者憑證（Credentials）問題，有個偷懶法]
+[當有在 local 端的使用者憑證（Credentials）問題，有個偷懶法](./CredentialsLazyWay/README.md)
 
 ---
